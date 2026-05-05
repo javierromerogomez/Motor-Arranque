@@ -1,0 +1,847 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260505194243VNK63K</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>2026050519424313VG7M</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>SdA: Diagnostico del motor de arranque</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Javier Romero</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777996794075</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>c9e2f4dc-3547-450d-8229-52c29167095e</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Inicio</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Inicio</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>c9e2f4dc-3547-450d-8229-52c29167095e</odePageId>
+      <odeBlockId>block-1777996868135-9f68g6ktb</odeBlockId>
+      <blockName>Diagnóstico y reparación del sistema de arranque</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>c9e2f4dc-3547-450d-8229-52c29167095e</odePageId>
+          <odeBlockId>block-1777996868135-9f68g6ktb</odeBlockId>
+          <odeIdeviceId>idevice-1777996868131-vhsm1wkch</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este proyecto tiene como objetivo que el alumnado adquiera las competencias necesarias para diagnosticar y reparar una avería en el sistema de arranque de un vehículo.</p>
+<p>A través de una metodología práctica basada en el trabajo en taller, el alumnado deberá identificar síntomas, realizar comprobaciones eléctricas, localizar la avería y aplicar la reparación adecuada.</p>
+<p>Se trata de una situación de aprendizaje orientada al desarrollo de habilidades técnicas reales, fomentando la autonomía, el trabajo en equipo y la resolución de problemas.</p>
+<p><img src="{{context_path}}/content/resources/motor arranque.jpg" width="600" height="398" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777996868131-vhsm1wkch","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este proyecto tiene como objetivo que el alumnado adquiera las competencias necesarias para diagnosticar y reparar una avería en el sistema de arranque de un vehículo.</p>\n<p>A través de una metodología práctica basada en el trabajo en taller, el alumnado deberá identificar síntomas, realizar comprobaciones eléctricas, localizar la avería y aplicar la reparación adecuada.</p>\n<p>Se trata de una situación de aprendizaje orientada al desarrollo de habilidades técnicas reales, fomentando la autonomía, el trabajo en equipo y la resolución de problemas.</p>\n<p><img src=\"{{context_path}}/content/resources/motor arranque.jpg\" width=\"600\" height=\"398\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777997001297-yacmo3tpm</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRESENTACIÓN DEL PROYECTO</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777997001297-yacmo3tpm</odePageId>
+      <odeBlockId>block-1777997032480-ztvyl0n7c</odeBlockId>
+      <blockName>Diagnóstico de averías en sistemas eléctricos del vehículo.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777997001297-yacmo3tpm</odePageId>
+          <odeBlockId>block-1777997032480-ztvyl0n7c</odeBlockId>
+          <odeIdeviceId>idevice-1777997032478-u79i0scib</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>1. Centro de interés o temática<br />La presente situación de aprendizaje se centra en el diagnóstico y reparación de averías en el sistema de arranque de un vehículo, concretamente en el motor de arranque y los elementos asociados del circuito eléctrico.</p>
+<p>Se plantea una situación real en la que el vehículo presenta un fallo de arranque, lo que requiere la aplicación de un procedimiento técnico sistemático para identificar la causa de la avería y resolverla.</p>
+<p>2. Nivel al que va dirigido</p>
+<p>Esta situación de aprendizaje está dirigida al alumnado del Ciclo Formativo de Grado Medio en Electromecánica de Vehículos Automóviles.</p>
+<p>3. Temporalización aproximada<br />La actividad se desarrollará a lo largo de 6 a 8 sesiones de 55 minutos, distribuidas de la siguiente manera:</p>
+<p>Sesión 1: Presentación del caso y análisis inicial<br />Sesión 2: Formulación de hipótesis y planificación de diagnóstico<br />Sesiones 3-5: Comprobaciones prácticas en el sistema de arranque<br />Sesión 6: Identificación de la avería y propuesta de reparación<br />Sesiones 7-8 (opcionales): Reparación y elaboración del informe técnico<br />4. Materia o materias implicadas</p>
+<p>Sistemas eléctricos y de seguridad del vehículo<br />Circuitos eléctricos auxiliares del vehículo<br />IPE (de forma transversal: trabajo en equipo y prevención de riesgos)<br />5. Idioma<br />La situación de aprendizaje se desarrollará en lengua castellana, incorporando de manera puntual vocabulario técnico en inglés propio del sector de la automoción.</p>
+<p>6. Descripción general<br />El alumnado se enfrentará a una situación realista en la que un vehículo presenta un fallo en el sistema de arranque (no arranca o lo hace de forma intermitente).</p>
+<p>A partir de este contexto, los estudiantes deberán:</p>
+<p>Analizar los síntomas iniciales del vehículo<br />Formular hipótesis sobre posibles causas de la avería<br />Diseñar un procedimiento de diagnóstico<br />Realizar comprobaciones técnicas (batería, conexiones, relé, motor de arranque, etc.)<br />Utilizar herramientas digitales y equipos de medición (multímetro, software de diagnosis, manuales técnicos digitales)<br />Identificar la avería real<br />Proponer y, en su caso, ejecutar la reparación<br />Elaborar un informe técnico final en el que se recoja todo el proceso seguido<br />La actividad se desarrollará mediante una metodología activa basada en el aprendizaje por problemas, fomentando la participación, la autonomía y el trabajo colaborativo del alumnado</p>
+<p>7. Justificación de la elección basada en la rutina de pensamiento (Tarea 1.1)<br />La elección de esta situación de aprendizaje se fundamenta en las conclusiones obtenidas tras la reflexión realizada en la tarea 1.1, en la que se analizó una experiencia previa de aula basada en el uso de un simulador combinado con el montaje real de circuitos eléctricos.</p>
+<p>A partir de dicha reflexión, se evidenció que el alumnado responde de manera especialmente positiva cuando se combinan entornos virtuales con actividades prácticas reales. Esta combinación facilita la comprensión de los contenidos técnicos, permitiendo al alumnado establecer una conexión más clara entre la teoría y su aplicación en contextos reales. En este sentido, la propuesta actual mantiene este enfoque metodológico, incorporando tanto el análisis previo como la intervención directa sobre el vehículo.</p>
+<p>Asimismo, se identificó la importancia de proporcionar una base inicial más estructurada antes de comenzar la actividad práctica, especialmente en lo relativo al uso de herramientas digitales y de medición. Por ello, en esta situación de aprendizaje se contempla una fase inicial de introducción y contextualización, donde se guiará al alumnado en la comprensión del problema y en el uso de los recursos necesarios para abordarlo con mayor seguridad.</p>
+<p>Otro de los aspectos clave extraídos de la reflexión fue la necesidad de fomentar la autonomía del alumnado, evitando una intervención excesivamente directiva por parte del docente. En coherencia con ello, esta situación de aprendizaje se plantea desde un enfoque basado en la resolución de problemas, en el que el alumnado debe analizar, formular hipótesis, comprobarlas y tomar decisiones, reproduciendo así un proceso similar al que encontrará en su entorno profesional.</p>
+<p>Del mismo modo, la experiencia previa puso de manifiesto la utilidad de los simuladores y herramientas digitales como apoyo al aprendizaje técnico. Por este motivo, la propuesta integra el uso de recursos digitales como software de diagnosis, documentación técnica online y equipos de medición, favoreciendo no solo la comprensión de los contenidos, sino también el desarrollo de la competencia digital.</p>
+<p>Finalmente, esta situación de aprendizaje incorpora mejoras derivadas de la experiencia analizada, como la inclusión de orientaciones más claras, posibles ejemplos guiados al inicio y una planificación más ajustada del tiempo, con el objetivo de optimizar el desarrollo de la actividad y facilitar que todo el alumnado avance con mayor confianza.</p>
+<p>En conjunto, la propuesta supone una evolución coherente a partir de la práctica reflexionada, manteniendo los aspectos que han demostrado ser eficaces e introduciendo ajustes que permiten mejorar la calidad del proceso de enseñanza-aprendizaje.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777997032478-u79i0scib","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>1. Centro de interés o temática<br />La presente situación de aprendizaje se centra en el diagnóstico y reparación de averías en el sistema de arranque de un vehículo, concretamente en el motor de arranque y los elementos asociados del circuito eléctrico.</p>\n<p>Se plantea una situación real en la que el vehículo presenta un fallo de arranque, lo que requiere la aplicación de un procedimiento técnico sistemático para identificar la causa de la avería y resolverla.</p>\n<p>2. Nivel al que va dirigido</p>\n<p>Esta situación de aprendizaje está dirigida al alumnado del Ciclo Formativo de Grado Medio en Electromecánica de Vehículos Automóviles.</p>\n<p>3. Temporalización aproximada<br />La actividad se desarrollará a lo largo de 6 a 8 sesiones de 55 minutos, distribuidas de la siguiente manera:</p>\n<p>Sesión 1: Presentación del caso y análisis inicial<br />Sesión 2: Formulación de hipótesis y planificación de diagnóstico<br />Sesiones 3-5: Comprobaciones prácticas en el sistema de arranque<br />Sesión 6: Identificación de la avería y propuesta de reparación<br />Sesiones 7-8 (opcionales): Reparación y elaboración del informe técnico<br />4. Materia o materias implicadas</p>\n<p>Sistemas eléctricos y de seguridad del vehículo<br />Circuitos eléctricos auxiliares del vehículo<br />IPE (de forma transversal: trabajo en equipo y prevención de riesgos)<br />5. Idioma<br />La situación de aprendizaje se desarrollará en lengua castellana, incorporando de manera puntual vocabulario técnico en inglés propio del sector de la automoción.</p>\n<p>6. Descripción general<br />El alumnado se enfrentará a una situación realista en la que un vehículo presenta un fallo en el sistema de arranque (no arranca o lo hace de forma intermitente).</p>\n<p>A partir de este contexto, los estudiantes deberán:</p>\n<p>Analizar los síntomas iniciales del vehículo<br />Formular hipótesis sobre posibles causas de la avería<br />Diseñar un procedimiento de diagnóstico<br />Realizar comprobaciones técnicas (batería, conexiones, relé, motor de arranque, etc.)<br />Utilizar herramientas digitales y equipos de medición (multímetro, software de diagnosis, manuales técnicos digitales)<br />Identificar la avería real<br />Proponer y, en su caso, ejecutar la reparación<br />Elaborar un informe técnico final en el que se recoja todo el proceso seguido<br />La actividad se desarrollará mediante una metodología activa basada en el aprendizaje por problemas, fomentando la participación, la autonomía y el trabajo colaborativo del alumnado</p>\n<p>7. Justificación de la elección basada en la rutina de pensamiento (Tarea 1.1)<br />La elección de esta situación de aprendizaje se fundamenta en las conclusiones obtenidas tras la reflexión realizada en la tarea 1.1, en la que se analizó una experiencia previa de aula basada en el uso de un simulador combinado con el montaje real de circuitos eléctricos.</p>\n<p>A partir de dicha reflexión, se evidenció que el alumnado responde de manera especialmente positiva cuando se combinan entornos virtuales con actividades prácticas reales. Esta combinación facilita la comprensión de los contenidos técnicos, permitiendo al alumnado establecer una conexión más clara entre la teoría y su aplicación en contextos reales. En este sentido, la propuesta actual mantiene este enfoque metodológico, incorporando tanto el análisis previo como la intervención directa sobre el vehículo.</p>\n<p>Asimismo, se identificó la importancia de proporcionar una base inicial más estructurada antes de comenzar la actividad práctica, especialmente en lo relativo al uso de herramientas digitales y de medición. Por ello, en esta situación de aprendizaje se contempla una fase inicial de introducción y contextualización, donde se guiará al alumnado en la comprensión del problema y en el uso de los recursos necesarios para abordarlo con mayor seguridad.</p>\n<p>Otro de los aspectos clave extraídos de la reflexión fue la necesidad de fomentar la autonomía del alumnado, evitando una intervención excesivamente directiva por parte del docente. En coherencia con ello, esta situación de aprendizaje se plantea desde un enfoque basado en la resolución de problemas, en el que el alumnado debe analizar, formular hipótesis, comprobarlas y tomar decisiones, reproduciendo así un proceso similar al que encontrará en su entorno profesional.</p>\n<p>Del mismo modo, la experiencia previa puso de manifiesto la utilidad de los simuladores y herramientas digitales como apoyo al aprendizaje técnico. Por este motivo, la propuesta integra el uso de recursos digitales como software de diagnosis, documentación técnica online y equipos de medición, favoreciendo no solo la comprensión de los contenidos, sino también el desarrollo de la competencia digital.</p>\n<p>Finalmente, esta situación de aprendizaje incorpora mejoras derivadas de la experiencia analizada, como la inclusión de orientaciones más claras, posibles ejemplos guiados al inicio y una planificación más ajustada del tiempo, con el objetivo de optimizar el desarrollo de la actividad y facilitar que todo el alumnado avance con mayor confianza.</p>\n<p>En conjunto, la propuesta supone una evolución coherente a partir de la práctica reflexionada, manteniendo los aspectos que han demostrado ser eficaces e introduciendo ajustes que permiten mejorar la calidad del proceso de enseñanza-aprendizaje.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777997127642-46ho1s2iq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿QUÉ VAS A APRENDER?</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿QUÉ VAS A APRENDER?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777997127642-46ho1s2iq</odePageId>
+      <odeBlockId>block-1777997793057-4287s6bdn</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777997127642-46ho1s2iq</odePageId>
+          <odeBlockId>block-1777997793057-4287s6bdn</odeBlockId>
+          <odeIdeviceId>idevice-1777997793054-jfog7zfez</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Hazlo sencillo:</p>
+<p>Diagnosticar averías<br />Usar multímetro<br />Reparar sistema de arranque<br />Elaborar informe técnico</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777997793054-jfog7zfez","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Hazlo sencillo:</p>\n<p>Diagnosticar averías<br />Usar multímetro<br />Reparar sistema de arranque<br />Elaborar informe técnico</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777997822191-1rzfmbg3e</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777997822191-1rzfmbg3e</odePageId>
+      <odeBlockId>block-1777997907347-yvgn5du00</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777997822191-1rzfmbg3e</odePageId>
+          <odeBlockId>block-1777997907347-yvgn5du00</odeBlockId>
+          <odeIdeviceId>idevice-1777997907341-rdqdiqiuj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El objetivo principal es que el alumnado visualice de forma no lineal el proceso de diagnóstico de una avería en el sistema de arranque de un vehículo. La herramienta digital MindMeister permite que los estudiantes organicen los distintos síntomas (no arranca, arranque lento, ruido anómalo, fallo intermitente) y los relacionen con posibles causas (batería, cableado, relé, motor de arranque) y comprobaciones específicas.</p>
+<p>De este modo, se facilita el paso de un pensamiento inicial desorganizado (“el coche no arranca”) a un pensamiento técnico estructurado (“si no gira el motor de arranque, compruebo batería → conexiones → relé → motor”), propio del entorno profesional.</p>
+<p>Justificación de la herramienta<br />Versatilidad y funcionalidad<br />La herramienta permite representar de forma visual y jerárquica el proceso de diagnóstico, organizando la información en nodos (síntoma → hipótesis → comprobación → solución). Esto favorece la comprensión de los sistemas eléctricos del vehículo y ayuda al alumnado a estructurar procedimientos técnicos complejos de forma clara y accesible.</p>
+<p>Contexto y disponibilidad<br />Al tratarse de una herramienta basada en la nube, se adapta perfectamente al contexto del aula-taller, permitiendo su uso tanto en el aula como en el taller de automoción. Además, no requiere instalación y puede utilizarse con los dispositivos disponibles en el centro.</p>
+<p>Accesibilidad<br />El alumnado puede consultar el mapa mental desde su dispositivo móvil mientras realiza las comprobaciones prácticas en el vehículo, lo que facilita la conexión entre el trabajo digital y la intervención real en el taller.</p>
+<p>Integración<br />Permite exportar el mapa mental o compartirlo mediante enlace, facilitando su entrega a través de plataformas educativas como Google Classroom o almacenamiento en la nube. Además, puede integrarse como parte del informe técnico final de la actividad.</p>
+<p>Edad y características del alumnado<br />El alumnado de Grado Medio en Electromecánica presenta un perfil eminentemente práctico y visual. En muchos casos, muestra dificultades para organizar información técnica de forma escrita, pero responde mejor a esquemas visuales y procesos estructurados.</p>
+<p>El uso del mapa mental actúa como un andamiaje cognitivo, permitiendo organizar ideas sin necesidad de redactar textos extensos, lo que se ajusta a su nivel de madurez y estilo de aprendizaje.</p>
+<p>Competencia digital<br />El alumnado suele tener una competencia digital operativa adecuada (uso de aplicaciones), pero necesita mejorar en la organización y tratamiento de la información. Esta herramienta les obliga a jerarquizar el proceso de diagnóstico, reforzando su competencia técnica y digital de forma integrada.</p>
+<p>Gestión de la incertidumbre<br />En el entorno del taller, el diagnóstico de averías implica un alto grado de incertidumbre. El uso de un mapa mental elaborado por el propio alumnado les proporciona una guía visual clara, reduciendo la improvisación y aumentando la seguridad antes de intervenir sobre el vehículo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777997907341-rdqdiqiuj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El objetivo principal es que el alumnado visualice de forma no lineal el proceso de diagnóstico de una avería en el sistema de arranque de un vehículo. La herramienta digital MindMeister permite que los estudiantes organicen los distintos síntomas (no arranca, arranque lento, ruido anómalo, fallo intermitente) y los relacionen con posibles causas (batería, cableado, relé, motor de arranque) y comprobaciones específicas.</p>\n<p>De este modo, se facilita el paso de un pensamiento inicial desorganizado (“el coche no arranca”) a un pensamiento técnico estructurado (“si no gira el motor de arranque, compruebo batería → conexiones → relé → motor”), propio del entorno profesional.</p>\n<p>Justificación de la herramienta<br />Versatilidad y funcionalidad<br />La herramienta permite representar de forma visual y jerárquica el proceso de diagnóstico, organizando la información en nodos (síntoma → hipótesis → comprobación → solución). Esto favorece la comprensión de los sistemas eléctricos del vehículo y ayuda al alumnado a estructurar procedimientos técnicos complejos de forma clara y accesible.</p>\n<p>Contexto y disponibilidad<br />Al tratarse de una herramienta basada en la nube, se adapta perfectamente al contexto del aula-taller, permitiendo su uso tanto en el aula como en el taller de automoción. Además, no requiere instalación y puede utilizarse con los dispositivos disponibles en el centro.</p>\n<p>Accesibilidad<br />El alumnado puede consultar el mapa mental desde su dispositivo móvil mientras realiza las comprobaciones prácticas en el vehículo, lo que facilita la conexión entre el trabajo digital y la intervención real en el taller.</p>\n<p>Integración<br />Permite exportar el mapa mental o compartirlo mediante enlace, facilitando su entrega a través de plataformas educativas como Google Classroom o almacenamiento en la nube. Además, puede integrarse como parte del informe técnico final de la actividad.</p>\n<p>Edad y características del alumnado<br />El alumnado de Grado Medio en Electromecánica presenta un perfil eminentemente práctico y visual. En muchos casos, muestra dificultades para organizar información técnica de forma escrita, pero responde mejor a esquemas visuales y procesos estructurados.</p>\n<p>El uso del mapa mental actúa como un andamiaje cognitivo, permitiendo organizar ideas sin necesidad de redactar textos extensos, lo que se ajusta a su nivel de madurez y estilo de aprendizaje.</p>\n<p>Competencia digital<br />El alumnado suele tener una competencia digital operativa adecuada (uso de aplicaciones), pero necesita mejorar en la organización y tratamiento de la información. Esta herramienta les obliga a jerarquizar el proceso de diagnóstico, reforzando su competencia técnica y digital de forma integrada.</p>\n<p>Gestión de la incertidumbre<br />En el entorno del taller, el diagnóstico de averías implica un alto grado de incertidumbre. El uso de un mapa mental elaborado por el propio alumnado les proporciona una guía visual clara, reduciendo la improvisación y aumentando la seguridad antes de intervenir sobre el vehículo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777997938350-scr3b655z</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Seguridad digital y licencias</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Seguridad digital y licencias</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777997938350-scr3b655z</odePageId>
+      <odeBlockId>block-1777997998610-5hg7ojrw6</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777997938350-scr3b655z</odePageId>
+          <odeBlockId>block-1777997998610-5hg7ojrw6</odeBlockId>
+          <odeIdeviceId>idevice-1777997998608-o2jj7w31a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Infografia SEGURIDAD.jpg" width="800" height="2000" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777997998608-o2jj7w31a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Infografia SEGURIDAD.jpg\" width=\"800\" height=\"2000\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777998371769-efdd63hox</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos para el alumnado</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para el alumnado</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777998371769-efdd63hox</odePageId>
+      <odeBlockId>block-1777998526114-hqb0az4d6</odeBlockId>
+      <blockName>Padlet</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777998371769-efdd63hox</odePageId>
+          <odeBlockId>block-1777998526114-hqb0az4d6</odeBlockId>
+          <odeIdeviceId>idevice-1777998526110-2o3dnv4i3</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://padlet.com/javierromero33/kit-de-recursos-diagnostico-del-sistema-de-arranque-4azpyq1n87d84bv9" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777998581190-cboobm1a2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Recursos para docentes</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Recursos para docentes</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777998581190-cboobm1a2</odePageId>
+      <odeBlockId>block-1777998626436-8ui7m5jt2</odeBlockId>
+      <blockName>Sitio web externo</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777998581190-cboobm1a2</odePageId>
+          <odeBlockId>block-1777998626436-8ui7m5jt2</odeBlockId>
+          <odeIdeviceId>idevice-1777998626436-4w4raxmdz</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://wakelet.com/wake/Q_HPox9MXTsTnSWD_J9eZ" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777998651866-7rgn05ihe</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea temporal</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777998651866-7rgn05ihe</odePageId>
+      <odeBlockId>block-1777998741125-lzxz3ia8k</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777998651866-7rgn05ihe</odePageId>
+          <odeBlockId>block-1777998741125-lzxz3ia8k</odeBlockId>
+          <odeIdeviceId>idevice-1777998741124-jkulg1y57</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Canva.jpg" width="1366" height="1932" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777998741124-jkulg1y57","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Canva.jpg\" width=\"1366\" height=\"1932\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777998772708-p6rkooi1l</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Actividades / tareas</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Actividades / tareas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777998772708-p6rkooi1l</odePageId>
+      <odeBlockId>block-1777998808581-zjo7975wq</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777998772708-p6rkooi1l</odePageId>
+          <odeBlockId>block-1777998808581-zjo7975wq</odeBlockId>
+          <odeIdeviceId>idevice-1777998808579-ttprdns6g</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <table border="1" style="width: 13.9332%; height: 135px; background-color: #F1C40F; border-color: #E03E2D; border-style: solid;">
+<tbody>
+<tr style="height: 33px;">
+<td style="width: 100%; height: 33px;">Diagnóstico</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 100%; height: 33px;">Multímetro</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 100%; height: 33px;">Reparación</td>
+</tr>
+<tr style="height: 33px;">
+<td style="width: 100%; height: 33px;">Informe</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777998808579-ttprdns6g","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<table border=\"1\" style=\"width: 13.9332%; height: 135px; background-color: #F1C40F; border-color: #E03E2D; border-style: solid;\">\n<tbody>\n<tr style=\"height: 33px;\">\n<td style=\"width: 100%; height: 33px;\">Diagnóstico</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 100%; height: 33px;\">Multímetro</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 100%; height: 33px;\">Reparación</td>\n</tr>\n<tr style=\"height: 33px;\">\n<td style=\"width: 100%; height: 33px;\">Informe</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777998950095-0ptejrok9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777998950095-0ptejrok9</odePageId>
+      <odeBlockId>block-1777998951712-5b347x5ls</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777998950095-0ptejrok9</odePageId>
+          <odeBlockId>block-1777998951712-5b347x5ls</odeBlockId>
+          <odeIdeviceId>idevice-1777998951710-ef3d5fm7g</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>🔹 Criterios de evaluación</p>
+<p><img src="{{context_path}}/content/resources/tabla evaluacion.jpg" width="768" height="474" alt="" /></p>
+<p>🔹 Instrumentos de evaluación</p>
+<p><br />- Rúbrica<br />- Escala de cotejo</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777998951710-ef3d5fm7g","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>🔹 Criterios de evaluación</p>\n<p><img src=\"{{context_path}}/content/resources/tabla evaluacion.jpg\" width=\"768\" height=\"474\" alt=\"\" /></p>\n<p>🔹 Instrumentos de evaluación</p>\n<p><br />- Rúbrica<br />- Escala de cotejo</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777999464229-af882n82h</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777999464229-af882n82h</odePageId>
+      <odeBlockId>block-1777999466155-y5v1fu0cp</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777999464229-af882n82h</odePageId>
+          <odeBlockId>block-1777999466155-y5v1fu0cp</odeBlockId>
+          <odeIdeviceId>idevice-1777999466153-2poct9kvv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>1. Identificación de la SdA<br />Módulo: Sistemas eléctricos y electrónicos del vehículo<br />Ciclo: Grado Medio en Electromecánica de Vehículos<br />Curso: 1º<br />Temporalización: 8 a 10 sesiones de 60 minutos<br />Centro: IES (indicar nombre del centro)</p>
+<p> <br />2. Introducción y Justificación<br />Esta situación de aprendizaje aborda el reto técnico de enfrentarse a un vehículo que no arranca, centrando el trabajo en el diagnóstico del sistema de arranque. Se plantea una metodología activa basada en el aprendizaje basado en problemas (ABP), donde el alumnado debe analizar una avería real y aplicar un proceso lógico de diagnóstico.</p>
+<p>El objetivo es que el alumnado abandone estrategias basadas en el “ensayo y error” y adopte un enfoque sistemático propio de un entorno profesional, desarrollando habilidades técnicas, autonomía y capacidad de resolución de problemas en el aula-taller.</p>
+<p> <br />3. Objetivos de Aprendizaje<br />Identificar los síntomas de averías en el sistema de arranque<br />Utilizar el multímetro para realizar mediciones eléctricas básicas<br />Interpretar esquemas eléctricos sencillos<br />Aplicar un proceso lógico de diagnóstico de averías<br />Realizar operaciones básicas de reparación en el vehículo<br />Elaborar informes técnicos de intervención<br />Aplicar criterios de seguridad y sostenibilidad en el taller<br /> <br />4. Vinculación Curricular (Criterios de Evaluación)<br />Identificación de síntomas de averías en sistemas eléctricos del vehículo<br />Realización de mediciones eléctricas básicas<br />Comprobación de elementos del circuito de arranque<br />Diagnóstico de averías siguiendo un procedimiento lógico<br />Reparación o sustitución de componentes<br />Elaboración de informes técnicos<br />Clasificación de residuos generados en el taller<br /> <br />5. Secuencia de Actividades<br />Fase 1: Análisis y planificación<br />Presentación del reto:<br />Análisis de un vehículo con fallo en el arranque.<br />Investigación:<br />Consulta de recursos digitales para comprender el sistema de arranque.<br />Organización del diagnóstico:<br />Elaboración de un mapa mental del proceso de diagnóstico.<br /> <br />Fase 2: Implementación técnica (taller)<br />Comprobación eléctrica:<br />Medición del estado de la batería con multímetro.<br />Diagnóstico del sistema:<br />Verificación del circuito de arranque (cableado, relé, motor de arranque).<br />Intervención:<br />Reparación o sustitución del componente defectuoso.<br /> <br />Fase 3: Finalización y reflexión<br />Gestión de residuos:<br />Clasificación de componentes dañados.<br />Comunicación:<br />Elaboración del informe técnico final.<br /> <br />6. Recursos y Herramientas Digitales<br />Hardware:</p>
+<p>Vehículos o sistemas de arranque<br />Multímetro<br />Herramientas de taller<br />Software de apoyo:</p>
+<p>MindMeister: para organizar el diagnóstico<br />Padlet: para compartir recursos<br />Canva: para elaborar el informe técnico<br />Google Classroom: para gestión de tareas<br /> <br />7. Estrategia de Evaluación (360º)<br />La evaluación será continua y basada en el proceso:</p>
+<p>Saber hacer (50%)<br />Evaluación del trabajo en taller mediante rúbrica (diagnóstico y reparación)<br />Saber organizar (20%)<br />Evaluación del mapa de diagnóstico mediante lista de cotejo (coevaluación)<br />Saber reflexionar (30%)<br />Evaluación del informe técnico y reflexión sobre el proceso<br /> <br />8. Atención a la Diversidad y Resolución de Problemas<br />Apoyo entre iguales:<br />Se fomentará el trabajo cooperativo, donde el alumnado con mayor dominio técnico apoyará a sus compañeros.</p>
+<p>Andamiaje:<br />Se proporcionarán guías visuales, esquemas y recursos digitales para facilitar el aprendizaje y reducir la dificultad inicial.</p>
+<p>Adaptación:<br />Las tareas se ajustarán a diferentes ritmos de aprendizaje, priorizando la comprensión práctica y el aprendizaje significativo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777999466153-2poct9kvv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>1. Identificación de la SdA<br />Módulo: Sistemas eléctricos y electrónicos del vehículo<br />Ciclo: Grado Medio en Electromecánica de Vehículos<br />Curso: 1º<br />Temporalización: 8 a 10 sesiones de 60 minutos<br />Centro: IES (indicar nombre del centro)</p>\n<p> <br />2. Introducción y Justificación<br />Esta situación de aprendizaje aborda el reto técnico de enfrentarse a un vehículo que no arranca, centrando el trabajo en el diagnóstico del sistema de arranque. Se plantea una metodología activa basada en el aprendizaje basado en problemas (ABP), donde el alumnado debe analizar una avería real y aplicar un proceso lógico de diagnóstico.</p>\n<p>El objetivo es que el alumnado abandone estrategias basadas en el “ensayo y error” y adopte un enfoque sistemático propio de un entorno profesional, desarrollando habilidades técnicas, autonomía y capacidad de resolución de problemas en el aula-taller.</p>\n<p> <br />3. Objetivos de Aprendizaje<br />Identificar los síntomas de averías en el sistema de arranque<br />Utilizar el multímetro para realizar mediciones eléctricas básicas<br />Interpretar esquemas eléctricos sencillos<br />Aplicar un proceso lógico de diagnóstico de averías<br />Realizar operaciones básicas de reparación en el vehículo<br />Elaborar informes técnicos de intervención<br />Aplicar criterios de seguridad y sostenibilidad en el taller<br /> <br />4. Vinculación Curricular (Criterios de Evaluación)<br />Identificación de síntomas de averías en sistemas eléctricos del vehículo<br />Realización de mediciones eléctricas básicas<br />Comprobación de elementos del circuito de arranque<br />Diagnóstico de averías siguiendo un procedimiento lógico<br />Reparación o sustitución de componentes<br />Elaboración de informes técnicos<br />Clasificación de residuos generados en el taller<br /> <br />5. Secuencia de Actividades<br />Fase 1: Análisis y planificación<br />Presentación del reto:<br />Análisis de un vehículo con fallo en el arranque.<br />Investigación:<br />Consulta de recursos digitales para comprender el sistema de arranque.<br />Organización del diagnóstico:<br />Elaboración de un mapa mental del proceso de diagnóstico.<br /> <br />Fase 2: Implementación técnica (taller)<br />Comprobación eléctrica:<br />Medición del estado de la batería con multímetro.<br />Diagnóstico del sistema:<br />Verificación del circuito de arranque (cableado, relé, motor de arranque).<br />Intervención:<br />Reparación o sustitución del componente defectuoso.<br /> <br />Fase 3: Finalización y reflexión<br />Gestión de residuos:<br />Clasificación de componentes dañados.<br />Comunicación:<br />Elaboración del informe técnico final.<br /> <br />6. Recursos y Herramientas Digitales<br />Hardware:</p>\n<p>Vehículos o sistemas de arranque<br />Multímetro<br />Herramientas de taller<br />Software de apoyo:</p>\n<p>MindMeister: para organizar el diagnóstico<br />Padlet: para compartir recursos<br />Canva: para elaborar el informe técnico<br />Google Classroom: para gestión de tareas<br /> <br />7. Estrategia de Evaluación (360º)<br />La evaluación será continua y basada en el proceso:</p>\n<p>Saber hacer (50%)<br />Evaluación del trabajo en taller mediante rúbrica (diagnóstico y reparación)<br />Saber organizar (20%)<br />Evaluación del mapa de diagnóstico mediante lista de cotejo (coevaluación)<br />Saber reflexionar (30%)<br />Evaluación del informe técnico y reflexión sobre el proceso<br /> <br />8. Atención a la Diversidad y Resolución de Problemas<br />Apoyo entre iguales:<br />Se fomentará el trabajo cooperativo, donde el alumnado con mayor dominio técnico apoyará a sus compañeros.</p>\n<p>Andamiaje:<br />Se proporcionarán guías visuales, esquemas y recursos digitales para facilitar el aprendizaje y reducir la dificultad inicial.</p>\n<p>Adaptación:<br />Las tareas se ajustarán a diferentes ritmos de aprendizaje, priorizando la comprensión práctica y el aprendizaje significativo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778000392639-vv77w8g9h</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Autoría</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Autoría</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778000392639-vv77w8g9h</odePageId>
+      <odeBlockId>block-1778000395777-uscyi3ng4</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778000392639-vv77w8g9h</odePageId>
+          <odeBlockId>block-1778000395777-uscyi3ng4</odeBlockId>
+          <odeIdeviceId>idevice-1778000395774-i80h3b52m</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autoría</strong><br />Este recurso didáctico ha sido elaborado por Javier Romero Gómez, profesor de la especialidad de Transporte y Mantenimiento de Vehículos, como parte del diseño de una Situación de Aprendizaje para el módulo de Sistemas eléctricos y electrónicos del vehículo del Ciclo Formativo de Grado Medio en Electromecánica de Vehículos.</p>
+<p> <br /><strong>Descripción del recurso</strong><br />El presente material constituye una Guía Didáctica y hoja de ruta para la Situación de Aprendizaje titulada:</p>
+<p>“Diagnóstico y reparación de averías en el sistema de arranque”</p>
+<p>Este recurso incluye:</p>
+<p>Secuenciación de actividades<br />Relación con criterios de evaluación<br />Instrumentos de evaluación (rúbricas y listas de cotejo)<br />Recursos digitales de apoyo<br />Orientaciones para el trabajo en el aula-taller<br />El objetivo es facilitar un aprendizaje práctico y contextualizado, donde el alumnado desarrolle competencias profesionales reales relacionadas con el diagnóstico y reparación de sistemas eléctricos del vehículo.</p>
+<p> <br /><strong>Licencia de uso</strong><br />Este material se publica bajo una licencia Creative Commons Atribución-NoComercial-CompartirIgual (CC BY-NC-SA 4.0).</p>
+<p>Reconocimiento: Debe citarse la autoría del recurso.<br />No comercial: No se permite su uso con fines comerciales.<br />Compartir igual: Las obras derivadas deberán mantener la misma licencia.<br /> <br /><strong>Imágenes y contenido multimedia</strong><br />Imágenes e ilustraciones: Utilizadas con fines educativos, procedentes de bancos de recursos libres o generadas mediante herramientas digitales.<br />Iconografía: Empleada con fines didácticos bajo licencias abiertas o de uso educativo.<br />Vídeos y recursos externos: Enlazados respetando la autoría y condiciones de uso de cada fuente.<br /> <br /><strong>Uso educativo</strong><br />Este recurso ha sido diseñado para su aplicación en entornos de Formación Profesional, concretamente en el ámbito de la Electromecánica de Vehículos.</p>
+<p>Se permite su uso, adaptación y distribución con fines educativos, orientados a:</p>
+<p>El desarrollo de la competencia técnica del alumnado<br />La mejora de la competencia digital<br />La aplicación de metodologías activas en el aula-taller</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778000395774-i80h3b52m","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autoría</strong><br />Este recurso didáctico ha sido elaborado por Javier Romero Gómez, profesor de la especialidad de Transporte y Mantenimiento de Vehículos, como parte del diseño de una Situación de Aprendizaje para el módulo de Sistemas eléctricos y electrónicos del vehículo del Ciclo Formativo de Grado Medio en Electromecánica de Vehículos.</p>\n<p> <br /><strong>Descripción del recurso</strong><br />El presente material constituye una Guía Didáctica y hoja de ruta para la Situación de Aprendizaje titulada:</p>\n<p>“Diagnóstico y reparación de averías en el sistema de arranque”</p>\n<p>Este recurso incluye:</p>\n<p>Secuenciación de actividades<br />Relación con criterios de evaluación<br />Instrumentos de evaluación (rúbricas y listas de cotejo)<br />Recursos digitales de apoyo<br />Orientaciones para el trabajo en el aula-taller<br />El objetivo es facilitar un aprendizaje práctico y contextualizado, donde el alumnado desarrolle competencias profesionales reales relacionadas con el diagnóstico y reparación de sistemas eléctricos del vehículo.</p>\n<p> <br /><strong>Licencia de uso</strong><br />Este material se publica bajo una licencia Creative Commons Atribución-NoComercial-CompartirIgual (CC BY-NC-SA 4.0).</p>\n<p>Reconocimiento: Debe citarse la autoría del recurso.<br />No comercial: No se permite su uso con fines comerciales.<br />Compartir igual: Las obras derivadas deberán mantener la misma licencia.<br /> <br /><strong>Imágenes y contenido multimedia</strong><br />Imágenes e ilustraciones: Utilizadas con fines educativos, procedentes de bancos de recursos libres o generadas mediante herramientas digitales.<br />Iconografía: Empleada con fines didácticos bajo licencias abiertas o de uso educativo.<br />Vídeos y recursos externos: Enlazados respetando la autoría y condiciones de uso de cada fuente.<br /> <br /><strong>Uso educativo</strong><br />Este recurso ha sido diseñado para su aplicación en entornos de Formación Profesional, concretamente en el ámbito de la Electromecánica de Vehículos.</p>\n<p>Se permite su uso, adaptación y distribución con fines educativos, orientados a:</p>\n<p>El desarrollo de la competencia técnica del alumnado<br />La mejora de la competencia digital<br />La aplicación de metodologías activas en el aula-taller</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
